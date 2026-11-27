@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nishma | Personal Portfolio</title>
+<style>
+*{box-sizing:border-box}
+:root{--brown:#65402f;--rose:#b97870;--cream:#fff9f1;--ink:#392b27}
+body{margin:0;font-family:Arial, sans-serif;color:var(--ink);background:linear-gradient(135deg,#f8eee5,#f7e7e8 55%,#eee8f5);min-height:100vh}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;background:#65402f;color:white}
+.brand{font-size:1.5rem;font-weight:800;letter-spacing:.5px}
+.brand span{color:#efc8bd}
+nav a{color:#fff8f1;text-decoration:none;margin-left:22px;font-size:.95rem}
+main{max-width:1080px;margin:54px auto;padding:0 24px}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center;background:#fffaf4e8;border:1px solid #fff;border-radius:30px;padding:65px 7%;box-shadow:0 18px 45px #68463818}
+.kicker{color:#a36d60;text-transform:uppercase;letter-spacing:3px;font-size:.78rem;font-weight:bold}
+h1{font-size:clamp(2.8rem,6vw,4.7rem);line-height:1.05;margin:15px 0}
+h1 span{color:#a86f65}
+.intro{font-size:1.1rem;line-height:1.8;color:#75645d;max-width:570px}
+.tag{display:inline-block;margin-top:14px;padding:10px 17px;border-radius:30px;background:#f2e2d8;color:#704b3e;font-size:.9rem}
+.card{min-height:280px;border-radius:26px;background:linear-gradient(145deg,#ead5c7,#f3e4df);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;border:1px solid #e5cfc2}
+.flower{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;background:#fff9f2;font-size:4rem;box-shadow:0 8px 24px #68463818;margin-bottom:18px}
+.card strong{font-size:1.25rem;color:#65402f}
+.card small{color:#80685e;margin-top:7px}
+footer{text-align:center;color:#806d65;padding:28px 15px;font-size:.9rem}
+@media(max-width:700px){header{padding:18px 6%;flex-wrap:wrap;gap:12px}nav a{margin:0 12px 0 0}.hero{grid-template-columns:1fr;padding:42px 8%;margin-top:20px}.card{min-height:220px}main{margin:24px auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Nishma<span>.</span></div>
+  <nav aria-label="Main navigation"><a href="#home">Home</a></nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div>
+      <div class="kicker">Welcome to my portfolio</div>
+      <h1>Hello, I'm <span>Nishma.</span></h1>
+      <p class="intro">I'm a BCA student at MRK College of Arts and Science. I enjoy reading books, listening to music, and expressing my creativity through drawing. Welcome to my little corner of the web!</p>
+      <div class="tag">Student · Reader · Music Lover · Artist</div>
+    </div>
+    <div class="card">
+      <div class="flower" aria-hidden="true">🌷</div>
+      <strong>A little about me</strong>
+      <small>Learning, creating & growing</small>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Nishma · Personal Portfolio</footer>
+</body>
+</html>
