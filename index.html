@@ -1,52 +1,464 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nishma | Personal Portfolio</title>
-<style>
-*{box-sizing:border-box}
-:root{--brown:#65402f;--rose:#b97870;--cream:#fff9f1;--ink:#392b27}
-body{margin:0;font-family:Arial, sans-serif;color:var(--ink);background:linear-gradient(135deg,#f8eee5,#f7e7e8 55%,#eee8f5);min-height:100vh}
-header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;background:#65402f;color:white}
-.brand{font-size:1.5rem;font-weight:800;letter-spacing:.5px}
-.brand span{color:#efc8bd}
-nav a{color:#fff8f1;text-decoration:none;margin-left:22px;font-size:.95rem}
-main{max-width:1080px;margin:54px auto;padding:0 24px}
-.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center;background:#fffaf4e8;border:1px solid #fff;border-radius:30px;padding:65px 7%;box-shadow:0 18px 45px #68463818}
-.kicker{color:#a36d60;text-transform:uppercase;letter-spacing:3px;font-size:.78rem;font-weight:bold}
-h1{font-size:clamp(3.2rem,6.5vw,5.2rem);line-height:1.05;margin:15px 0;color:#2563eb}
-h1 span{color:inherit}
-.intro{font-size:1.1rem;line-height:1.8;color:#75645d;max-width:570px}
-.tag{display:inline-block;margin-top:14px;padding:10px 17px;border-radius:30px;background:#f2e2d8;color:#704b3e;font-size:.9rem}
-.card{min-height:280px;border-radius:26px;background:linear-gradient(145deg,#ead5c7,#f3e4df);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;border:1px solid #e5cfc2}
-.flower{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;background:#fff9f2;font-size:4rem;box-shadow:0 8px 24px #68463818;margin-bottom:18px}
-.card strong{font-size:1.25rem;color:#65402f}
-.card small{color:#80685e;margin-top:7px}
-footer{text-align:center;color:#806d65;padding:28px 15px;font-size:.9rem}
-@media(max-width:700px){header{padding:18px 6%;flex-wrap:wrap;gap:12px}nav a{margin:0 12px 0 0}.hero{grid-template-columns:1fr;padding:42px 8%;margin-top:20px}.card{min-height:220px}main{margin:24px auto}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fanoon Studio creates customized gift hampers, birthday gifts, personalized photo frames and henna designs.">
+  <title>Fanoon Studio | Thoughtful Gifts & Henna Art</title>
+  <style>
+    :root {
+      --cream: #fbf7ef;
+      --ivory: #fffdf8;
+      --champagne: #c6a96c;
+      --gold: #b0935c;
+      --sand: #e7dcc8;
+      --taupe: #756d62;
+      --ink: #3a352f;
+      --brown: #5d5147;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top right, rgba(198, 169, 108, 0.12), transparent 28rem),
+        linear-gradient(135deg, #faf6ed, #f4ede1 55%, #ece3d4);
+      min-height: 100vh;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(74, 68, 61, 0.97);
+      color: var(--ivory);
+      border-bottom: 1px solid rgba(215, 195, 155, 0.24);
+      backdrop-filter: blur(12px);
+    }
+
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.45rem;
+      letter-spacing: 1.5px;
+    }
+
+    .brand span { color: #d7c39b; }
+
+    nav {
+      display: flex;
+      gap: 24px;
+    }
+
+    nav a {
+      color: #f8f1e5;
+      text-decoration: none;
+      font-size: 0.92rem;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover,
+    nav a:focus-visible { color: #d7c39b; }
+
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 54px 24px 36px;
+    }
+
+    section { scroll-margin-top: 90px; }
+
+    .hero {
+      min-height: 520px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 42px;
+      align-items: center;
+      background: rgba(255, 253, 247, 0.92);
+      border: 1px solid var(--sand);
+      border-radius: 30px;
+      padding: 68px 7%;
+      box-shadow: 0 24px 55px rgba(116, 102, 80, 0.12);
+    }
+
+    .kicker {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 3.5px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    h1 {
+      max-width: 640px;
+      font-size: clamp(3rem, 7vw, 5.2rem);
+      line-height: 1.02;
+      margin: 16px 0 20px;
+      color: var(--ink);
+      letter-spacing: -2px;
+    }
+
+    h1 span {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .intro {
+      max-width: 590px;
+      font-size: 1.08rem;
+      line-height: 1.8;
+      color: var(--taupe);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 22px;
+      border-radius: 999px;
+      border: 1px solid var(--gold);
+      background: var(--gold);
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--brown);
+    }
+
+    .button:hover,
+    .button:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 9px 18px rgba(116, 102, 80, 0.18);
+    }
+
+    .hero-art {
+      min-height: 330px;
+      border-radius: 50% 50% 28px 28px;
+      background:
+        linear-gradient(150deg, rgba(255, 253, 248, 0.5), transparent),
+        linear-gradient(145deg, #e8dec9, #f5efe4);
+      border: 1px solid #ded0b5;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 36px 24px;
+    }
+
+    .gift-mark {
+      width: 150px;
+      height: 150px;
+      border: 1px solid rgba(176, 147, 92, 0.5);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: rgba(255, 250, 241, 0.82);
+      box-shadow: 0 12px 30px rgba(116, 102, 80, 0.12);
+      font-size: 4.5rem;
+      margin: 0 auto 20px;
+    }
+
+    .hero-art strong {
+      display: block;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.25rem;
+      color: var(--brown);
+    }
+
+    .hero-art small {
+      display: block;
+      color: var(--taupe);
+      margin-top: 8px;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 650px;
+      margin: 72px auto 28px;
+    }
+
+    .section-heading .kicker {
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      color: var(--brown);
+    }
+
+    .section-heading p {
+      color: var(--taupe);
+      line-height: 1.7;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 36px;
+      align-items: center;
+      padding: 44px;
+      border: 1px solid var(--sand);
+      border-radius: 26px;
+      background: rgba(255, 253, 247, 0.82);
+    }
+
+    .about-mark {
+      min-height: 260px;
+      border-radius: 22px;
+      background: linear-gradient(145deg, #d9caae, #efe5d2);
+      display: grid;
+      place-items: center;
+      color: var(--brown);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 3.6rem;
+      letter-spacing: 4px;
+    }
+
+    .about-copy h2 {
+      margin-top: 0;
+      color: var(--brown);
+      font-size: clamp(2rem, 4vw, 3rem);
+    }
+
+    .about-copy p {
+      color: var(--taupe);
+      line-height: 1.85;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .product-card {
+      min-height: 290px;
+      padding: 26px 22px;
+      border: 1px solid var(--sand);
+      border-radius: 22px;
+      background: rgba(255, 253, 247, 0.88);
+      text-align: center;
+      box-shadow: 0 14px 35px rgba(116, 102, 80, 0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 38px rgba(116, 102, 80, 0.14);
+    }
+
+    .product-icon {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 18px;
+      background: linear-gradient(145deg, #e8dec9, #f5efe4);
+      border: 1px solid #ded0b5;
+      font-size: 3.2rem;
+    }
+
+    .product-card h3 {
+      margin: 8px 0 10px;
+      color: var(--brown);
+      font-size: 1.25rem;
+    }
+
+    .product-card p {
+      margin: 0;
+      color: var(--taupe);
+      line-height: 1.65;
+      font-size: 0.92rem;
+    }
+
+    .contact {
+      margin-top: 72px;
+      padding: 48px 24px;
+      border: 1px solid var(--sand);
+      border-radius: 26px;
+      background: linear-gradient(145deg, rgba(255, 253, 247, 0.95), rgba(239, 229, 210, 0.88));
+      text-align: center;
+      box-shadow: 0 18px 45px rgba(116, 102, 80, 0.1);
+    }
+
+    .contact h2 {
+      margin: 0 0 12px;
+      color: var(--brown);
+      font-size: clamp(2rem, 5vw, 3.2rem);
+    }
+
+    .contact p {
+      color: var(--taupe);
+      margin: 0 0 22px;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .email-link {
+      color: var(--brown);
+      text-decoration: none;
+      border-bottom: 1px solid var(--gold);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--taupe);
+      padding: 28px 15px;
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr 0.65fr; }
+      .product-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 700px) {
+      header {
+        padding: 16px 5%;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      nav { gap: 14px; }
+      main { padding: 24px 16px 30px; }
+
+      .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: 42px 8%;
+        gap: 28px;
+      }
+
+      h1 { letter-spacing: -1px; }
+      .hero-art { min-height: 260px; }
+      .about { grid-template-columns: 1fr; padding: 24px; }
+      .about-mark { min-height: 180px; }
+      .product-grid { grid-template-columns: 1fr; }
+      .section-heading { margin-top: 52px; }
+      .contact { margin-top: 52px; }
+    }
+  </style>
 </head>
 <body>
-<header>
-  <div class="brand">Nishma<span>.</span></div>
-  <nav aria-label="Main navigation"><a href="#home">Home</a></nav>
-</header>
-<main>
-  <section class="hero" id="home">
-    <div>
-      <div class="kicker">Welcome to my portfolio</div>
-      <h1>Hello, I'm <span>Nishma.</span></h1>
-      <p class="intro">I'm a BCA student at MRK College of Arts and Science. I enjoy reading books, listening to music, and expressing my creativity through drawing. Welcome to my little corner of the web!</p>
-      <div class="tag">Student · Reader · Music Lover · Artist</div>
-    </div>
-    <div class="card">
-      <div class="flower" aria-hidden="true">🌷</div>
-      <strong>A little about me</strong>
-      <small>Learning, creating & growing</small>
-    </div>
-  </section>
-</main>
-<footer>© 2026 Nishma · Personal Portfolio</footer>
+  <header>
+    <div class="brand">Fanoon <span>Studio</span></div>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <div class="kicker">Thoughtfully made with elegance</div>
+        <h1>Celebrate every moment with <span>Fanoon.</span></h1>
+        <p class="intro">Thoughtful gift hampers, personalized keepsakes and beautiful henna art—created to make birthdays, celebrations and meaningful occasions feel extraordinary.</p>
+        <div class="hero-actions">
+          <a class="button" href="#products">Explore Our Collections</a>
+          <a class="button secondary" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div>
+          <div class="gift-mark" aria-hidden="true">🎁</div>
+          <strong>Made with care</strong>
+          <small>Personal · Elegant · Memorable</small>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="section-heading">
+        <span class="kicker">About Fanoon Studio</span>
+        <h2>Gifting, made personal</h2>
+      </div>
+      <div class="about">
+        <div class="about-mark" aria-label="Fanoon Studio">FS</div>
+        <div class="about-copy">
+          <h2>Where thoughtful details become lasting memories</h2>
+          <p>Fanoon Studio brings together beautiful gifting and creative artistry. From customized hampers and birthday surprises to personalized photo frames and intricate henna designs, every creation is shaped around the person and occasion it celebrates.</p>
+          <p>Our focus is on warm presentation, meaningful personalization and elegant finishing touches.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="section-heading">
+        <span class="kicker">Our Collections</span>
+        <h2>Made for meaningful moments</h2>
+        <p>Explore the creative offerings at Fanoon Studio.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-icon" aria-hidden="true">🧺</div>
+          <h3>Gift Hampers</h3>
+          <p>Customized hampers curated with care for your special moments.</p>
+        </article>
+        <article class="product-card">
+          <div class="product-icon" aria-hidden="true">🎂</div>
+          <h3>Birthday Gifts</h3>
+          <p>Personalized birthday gifts designed to feel thoughtful and unique.</p>
+        </article>
+        <article class="product-card">
+          <div class="product-icon" aria-hidden="true">🖼️</div>
+          <h3>Photo Frames</h3>
+          <p>Elegant personalized frames for your favourite memories.</p>
+        </article>
+        <article class="product-card">
+          <div class="product-icon" aria-hidden="true">🌿</div>
+          <h3>Henna Designs</h3>
+          <p>Graceful henna artistry for celebrations and special occasions.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Let’s Create Something Special</h2>
+      <p>Share your occasion and ideas with Fanoon Studio.</p>
+      <div class="contact-links">
+        <a class="button secondary" href="mailto:fanoonstudio11@gmail.com">
+          Email: <span class="email-link">fanoonstudio11@gmail.com</span>
+        </a>
+        <a class="button" href="https://wa.me/0000000000" target="_blank" rel="noopener noreferrer" aria-label="Contact Fanoon Studio on WhatsApp">WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Fanoon Studio · Thoughtful gifts and elegant artistry</footer>
 </body>
 </html>
