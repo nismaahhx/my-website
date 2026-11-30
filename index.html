@@ -332,6 +332,36 @@
       border-bottom: 1px solid var(--gold);
     }
 
+    .contact-form {
+      max-width: 620px;
+      display: grid;
+      gap: 12px;
+      margin: 24px auto 0;
+      text-align: left;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      border: 1px solid var(--sand);
+      border-radius: 12px;
+      background: var(--ivory);
+      color: var(--ink);
+      font: inherit;
+      padding: 14px 16px;
+    }
+
+    .contact-form textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .contact-form button {
+      justify-self: center;
+      font: inherit;
+      cursor: pointer;
+    }
+
     footer {
       text-align: center;
       color: var(--taupe);
@@ -386,7 +416,7 @@
     <section class="hero" id="home">
       <div>
         <div class="kicker">Thoughtfully made with elegance</div>
-        <h1>Celebrate every moment with <span>Fanoon.</span></h1>
+        <h1>Celebrate every moment with <span>Fanoon Studio</span></h1>
         <p class="intro">Thoughtful gift hampers, personalized keepsakes and beautiful henna art—created to make birthdays, celebrations and meaningful occasions feel extraordinary.</p>
         <div class="hero-actions">
           <a class="button" href="#products">Explore Our Collections</a>
@@ -456,6 +486,22 @@
         </a>
         <a class="button" href="https://wa.me/0000000000" target="_blank" rel="noopener noreferrer" aria-label="Contact Fanoon Studio on WhatsApp">WhatsApp</a>
       </div>
+      <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="aee2a7e9-bdce-4c5c-bc56-5251cd7e4551">
+        <label>
+          Name
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" required></textarea>
+        </label>
+        <button class="button" type="submit">Send Message</button>
+      </form>
     </section>
   </main>
 
